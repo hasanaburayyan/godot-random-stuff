@@ -1,0 +1,44 @@
+[gd_scene load_steps=2 format=3 uid="uid://cuja7ktdfysc8"]
+
+[ext_resource type="Script" uid="uid://ci70lngkv8whr" path="res://ui/market_place/game_entry.gd" id="1_xsody"]
+
+[node name="GameEntry" type="HBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 8
+script = ExtResource("1_xsody")
+
+[node name="GameNameLabel" type="Label" parent="."]
+layout_mode = 2
+size_flags_horizontal = 0
+custom_minimum_size = Vector2(80, 0)
+text = "Game name"
+
+[node name="GameDescriptionLabel" type="Label" parent="."]
+layout_mode = 2
+size_flags_horizontal = 0
+custom_minimum_size = Vector2(100, 0)
+custom_maximum_size = Vector2(120, 0)
+text = "This game follows the story of young
+neo"
+autowrap_mode = 2
+clip_contents = true
+
+[node name="AuthorLabel" type="Label" parent="."]
+layout_mode = 2
+size_flags_horizontal = 0
+custom_minimum_size = Vector2(80, 0)
+text = "John Doe, Indie games"
+
+[node name="TagsLabel" type="Label" parent="."]
+layout_mode = 2
+size_flags_horizontal = 0
+custom_minimum_size = Vector2(80, 0)
+text = "chess, strategy, board game"
+
+[node name="DownloadButton" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+custom_minimum_size = Vector2(60, 0)
+text = "Download"
